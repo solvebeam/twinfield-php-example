@@ -26,8 +26,8 @@ Composer installs these packages with them:
 Install the packages:
 
 ```sh
-git clone https://github.com/solvebeam/twinfield-php-test.git
-cd twinfield-php-test
+git clone https://github.com/solvebeam/twinfield-php-example.git
+cd twinfield-php-example
 composer install
 ```
 
